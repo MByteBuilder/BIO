@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIOXPHARMA France – Courtage Pharmaceutique Stratégique</title>
+    <meta name="description" content="BIOXPHARMA France – Courtier pharmaceutique agréé ANSM. Génériques de haute valeur, biosimilaires, insuline et vaccins pour le marché français.">
+    <meta name="keywords" content="BIOXPHARMA, courtage pharmaceutique, ANSM, génériques, biosimilaires, insuline, vaccins, France">
+    <meta name="author" content="BIOXPHARMA">
+
+    <!--====== Google Fonts ======-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!--====== Bootstrap css ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/fonts/fontawesome/css/all.min.css" />
+    <!--====== Main Css ======-->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <!--====== NAVBAR (static white, becomes fixed on scroll) ======-->
+    <nav class="bx-nav" id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo">
+                    <img src="assets/img/logo.png" alt="BIOXPHARMA">
+                </a>
+                <div class="nav-links" id="navLinks">
+                    <a href="#about" data-fr="À propos" data-en="About">À propos</a>
+                    <a href="#portfolio" data-fr="Portfolio" data-en="Portfolio">Portfolio</a>
+                    <a href="#pillars" data-fr="Nos Piliers" data-en="Our Pillars">Nos Piliers</a>
+                    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <div class="lang-switch">
+                        <button id="btn-fr" class="active" onclick="switchLang('fr')">FR</button>
+                        <button id="btn-en" onclick="switchLang('en')">EN</button>
+                    </div>
+                    <a href="#contact" class="btn-nav-cta" data-fr="Nous Contacter" data-en="Contact Us">Nous Contacter</a>
+                    <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Spacer injected by JS when nav becomes fixed -->
+    <div class="nav-spacer" id="navSpacer"></div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu-panel" id="mobilePanel">
+        <button class="mm-close" id="mobileClose"><i class="fas fa-times"></i></button>
+        <img src="assets/img/logo.png" alt="BIOXPHARMA" class="mm-logo">
+        <div class="mm-links">
+            <a href="#about" data-fr="À propos" data-en="About">À propos</a>
+            <a href="#portfolio" data-fr="Portfolio" data-en="Portfolio">Portfolio</a>
+            <a href="#pillars" data-fr="Nos Piliers" data-en="Our Pillars">Nos Piliers</a>
+            <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+        </div>
+        <div class="mm-lang">
+            <button class="active mm-fr" onclick="switchLang('fr')">FR</button>
+            <button class="mm-en" onclick="switchLang('en')">EN</button>
+        </div>
+    </div>
+
+    <!--====== HERO (padding-based height) ======-->
+    <section class="bx-hero">
+        <video id="heroVideo" autoplay muted playsinline>
+            <source src="assets/img/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-inner">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="hero-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span data-fr="Licence de courtage ANSM" data-en="ANSM Brokerage License">Licence de courtage ANSM</span>
+                        </div>
+                        <h1 data-fr="Courtage Pharmaceutique <span class='accent'>Stratégique</span> pour la France"
+                            data-en="<span class='accent'>Strategic</span> Pharmaceutical Brokerage for France"
+                            data-html="true">
+                            Courtage Pharmaceutique <span class="accent">Stratégique</span> pour la France
+                        </h1>
+                        <p class="hero-desc"
+                           data-fr="Précision, confiance et excellence au service de la distribution pharmaceutique de haute valeur en France."
+                           data-en="Precision, trust and excellence serving high-value pharmaceutical distribution in France.">
+                            Précision, confiance et excellence au service de la distribution pharmaceutique de haute valeur en France.
+                        </p>
+                        <a href="#contact" class="btn-hero">
+                            <span data-fr="Discutons Ensemble" data-en="Get in Touch">Discutons Ensemble</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== TRUST BAR ======-->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fas fa-capsules"></i></div>
+                    <div class="trust-text">
+                        <strong>4</strong>
+                        <span data-fr="Catégories Thérapeutiques" data-en="Therapeutic Categories">Catégories Thérapeutiques</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fas fa-flag"></i></div>
+                    <div class="trust-text">
+                        <strong>100%</strong>
+                        <span data-fr="Marché Français" data-en="French Market">Marché Français</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="trust-text">
+                        <strong>ANSM</strong>
+                        <span data-fr="Licence Réglementée" data-en="Regulated License">Licence Réglementée</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon"><i class="fas fa-check-double"></i></div>
+                    <div class="trust-text">
+                        <strong data-fr="Conforme" data-en="Compliant">Conforme</strong>
+                        <span data-fr="Chaîne Traçable" data-en="Traceable Supply Chain">Chaîne Traçable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== ABOUT ======-->
+    <section id="about" class="section about-block">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-img-wrap">
+                        <img src="assets/img/section-bg/about-pharma.jpg" alt="BIOXPHARMA France">
+                        <div class="img-accent">
+                            <i class="fas fa-shield-alt"></i>
+                            <span data-fr="Agréé ANSM" data-en="ANSM Approved">Agréé ANSM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <div class="section-tag" data-fr="À propos de BIOXPHARMA" data-en="About BIOXPHARMA">À propos de BIOXPHARMA</div>
+                    <h2 class="section-title"
+                        data-fr="Courtier Pharmaceutique Premium pour le Marché Français"
+                        data-en="Premium Pharmaceutical Broker for the French Market">
+                        Courtier Pharmaceutique Premium pour le Marché Français
+                    </h2>
+                    <p class="section-desc" style="max-width:none;"
+                       data-fr="BIOXPHARMA est une société spécialisée dans le courtage pharmaceutique et l'approvisionnement stratégique. Ses opérations sont centrées sur BIOXPHARMA France, qui détient une licence de courtage de produits pharmaceutiques délivrée et réglementée par l'Agence Nationale de Sécurité du Médicament et des produits de santé (ANSM)."
+                       data-en="BIOXPHARMA is a specialized pharmaceutical brokerage and strategic sourcing company. Its operations are centered on BIOXPHARMA France, which holds a pharmaceutical product brokerage license issued and regulated by the French National Agency for the Safety of Medicines and Health Products (ANSM).">
+                        BIOXPHARMA est une société spécialisée dans le courtage pharmaceutique et l'approvisionnement stratégique. Ses opérations sont centrées sur BIOXPHARMA France, qui détient une licence de courtage de produits pharmaceutiques délivrée et réglementée par l'Agence Nationale de Sécurité du Médicament et des produits de santé (ANSM).
+                    </p>
+                    <br>
+                    <p class="section-desc" style="max-width:none;"
+                       data-fr="Positionnée comme courtier pharmaceutique premium, BIOXPHARMA se spécialise dans la connexion des fabricants avec le marché français réglementé. L'entreprise travaille en étroite collaboration avec un réseau de fournisseurs de confiance, garantissant l'accès aux produits pharmaceutiques critiques via une chaîne d'approvisionnement conforme, transparente et efficace."
+                       data-en="Positioned as a premium pharmaceutical broker, BIOXPHARMA specializes in connecting manufacturers with the regulated French market. The company works closely with a network of trusted suppliers, ensuring access to critical pharmaceutical products through a compliant, transparent, and efficient supply chain.">
+                        Positionnée comme courtier pharmaceutique premium, BIOXPHARMA se spécialise dans la connexion des fabricants avec le marché français réglementé. L'entreprise travaille en étroite collaboration avec un réseau de fournisseurs de confiance, garantissant l'accès aux produits pharmaceutiques critiques via une chaîne d'approvisionnement conforme, transparente et efficace.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== VISION ======-->
+    <section class="section vision-block">
+        <div class="container">
+            <div class="vision-grid">
+                <div>
+                    <div class="section-tag" data-fr="Notre Vision" data-en="Our Vision">Notre Vision</div>
+                    <h2 class="section-title"
+                        data-fr="Engagement à Long Terme pour la Santé en France"
+                        data-en="Long-Term Commitment to Healthcare in France">
+                        Engagement à Long Terme pour la Santé en France
+                    </h2>
+                    <p class="section-desc" style="max-width:none;"
+                       data-fr="Animée par la discrétion, la fiabilité et la discipline réglementaire, BIOXPHARMA est conçue pour servir les établissements de santé, les distributeurs et les partenaires à travers des modèles de distribution sur mesure adaptés aux exigences du marché français. Chaque engagement est abordé avec une vision à long terme — en priorisant la sécurité des patients, les réglementations sanitaires, la traçabilité et les partenariats durables."
+                       data-en="Driven by discretion, reliability, and regulatory discipline, BIOXPHARMA is built to serve healthcare institutions, distributors, and partners through tailored distribution models adapted to the requirements of the French market. Every engagement is approached with a long-term vision—prioritizing patient safety, health safety regulations, traceability, and sustainable partnerships.">
+                        Animée par la discrétion, la fiabilité et la discipline réglementaire, BIOXPHARMA est conçue pour servir les établissements de santé, les distributeurs et les partenaires à travers des modèles de distribution sur mesure adaptés aux exigences du marché français. Chaque engagement est abordé avec une vision à long terme — en priorisant la sécurité des patients, les réglementations sanitaires, la traçabilité et les partenariats durables.
+                    </p>
+                </div>
+                <div class="vision-images">
+                    <div class="v-img"><img src="assets/img/circle-image-gallery/v01.jpg" alt=""></div>
+                    <div class="v-img"><img src="assets/img/circle-image-gallery/v02.jpg" alt=""></div>
+                    <div class="v-img"><img src="assets/img/circle-image-gallery/v03.jpg" alt=""></div>
+                    <div class="v-img"><img src="assets/img/circle-image-gallery/v04.jpg" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== FOUNDATIONAL PILLARS (image cards) ======-->
+    <section class="section fp-block">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center">
+                        <div class="section-tag justify-content-center">
+                            <span data-fr="Nos Piliers Fondamentaux" data-en="Our Foundational Pillars">Nos Piliers Fondamentaux</span>
+                        </div>
+                        <h2 class="section-title"
+                            data-fr="Bâtir une Infrastructure Solide : Les Fondations de BIOXPHARMA"
+                            data-en="Cementing a Robust Infrastructure: The Cornerstones of BIOXPHARMA">
+                            Bâtir une Infrastructure Solide : Les Fondations de BIOXPHARMA
+                        </h2>
+                    </div>
+                </div>
+            </div>
+            <div class="fp-grid">
+                <div class="fp-card">
+                    <h4 data-fr="Partenariats Inébranlables" data-en="Unwavering Partnerships">Partenariats Inébranlables</h4>
+                    <div class="fp-card-img">
+                        <img src="assets/img/img-title-box/01a.jpg" alt="">
+                    </div>
+                </div>
+                <div class="fp-card">
+                    <h4 data-fr="Assurance Qualité Sans Compromis" data-en="Uncompromised Quality Assurance">Assurance Qualité Sans Compromis</h4>
+                    <div class="fp-card-img">
+                        <img src="assets/img/img-title-box/02a.jpg" alt="">
+                    </div>
+                </div>
+                <div class="fp-card">
+                    <h4 data-fr="Chaîne d'Approvisionnement Optimisée" data-en="Streamlined Supply Chain">Chaîne d'Approvisionnement Optimisée</h4>
+                    <div class="fp-card-img">
+                        <img src="assets/img/img-title-box/03a.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== PERPETUAL IMPROVEMENT ======-->
+    <section class="section pi-block">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="pi-content text-center">
+                        <h2 class="section-title"
+                            data-fr="Amélioration Perpétuelle"
+                            data-en="Perpetual Improvement">
+                            Amélioration Perpétuelle
+                        </h2>
+                        <p data-fr="Notre engagement envers l'amélioration perpétuelle imprègne chaque facette de nos opérations. Cela inclut l'évaluation et l'amélioration continues de nos processus de sélection de partenaires, de nos protocoles d'assurance qualité et de notre gestion de la chaîne d'approvisionnement. Nous sollicitons activement les retours, restons à la pointe des avancées du secteur et intégrons les meilleures pratiques pour affiner continuellement nos processus et offrir des produits pharmaceutiques de qualité supérieure à nos clients."
+                           data-en="Our commitment to perpetual improvement permeates every facet of our operations. This includes continual appraisal and enhancement of our partner selection processes, quality assurance protocols, and supply chain management. We actively solicit feedback, stay abreast of industry advancements, and incorporate best practices to continually refine our processes and consistently deliver superior pharmaceutical products to our esteemed customers.">
+                            Notre engagement envers l'amélioration perpétuelle imprègne chaque facette de nos opérations. Cela inclut l'évaluation et l'amélioration continues de nos processus de sélection de partenaires, de nos protocoles d'assurance qualité et de notre gestion de la chaîne d'approvisionnement. Nous sollicitons activement les retours, restons à la pointe des avancées du secteur et intégrons les meilleures pratiques pour affiner continuellement nos processus et offrir des produits pharmaceutiques de qualité supérieure à nos clients.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== CUSTOMER CENTRICITY ======-->
+    <section class="cc-block">
+        <div class="container">
+            <div class="cc-card">
+                <div class="cc-accent">
+                    <div class="cc-icon"><i class="fas fa-users"></i></div>
+                    <h3 data-fr="Orientation Client" data-en="Customer Centricity">Orientation Client</h3>
+                    <div class="cc-highlights">
+                        <div class="cc-hl">
+                            <i class="fas fa-check"></i>
+                            <span data-fr="Alliances solides" data-en="Robust alliances">Alliances solides</span>
+                        </div>
+                        <div class="cc-hl">
+                            <i class="fas fa-check"></i>
+                            <span data-fr="Assurance qualité" data-en="Quality assurance">Assurance qualité</span>
+                        </div>
+                        <div class="cc-hl">
+                            <i class="fas fa-check"></i>
+                            <span data-fr="Résultats exceptionnels" data-en="Exceptional outcomes">Résultats exceptionnels</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cc-content">
+                    <div class="section-tag" data-fr="Notre Engagement" data-en="Our Commitment">Notre Engagement</div>
+                    <h2 data-fr="La satisfaction client au cœur de chaque décision"
+                        data-en="Customer satisfaction at the heart of every decision">
+                        La satisfaction client au cœur de chaque décision
+                    </h2>
+                    <p data-fr="BIOXPHARMA accorde la plus grande importance à la satisfaction client. Nous nous efforçons de comprendre et de répondre aux exigences spécifiques de nos clients. En forgeant des alliances solides avec des fournisseurs fiables et en maintenant un cadre d'assurance qualité exemplaire, nous aspirons à offrir des résultats exceptionnels qui surpassent les attentes de nos clients."
+                       data-en="BIOXPHARMA places the utmost importance on customer satisfaction. We strive to comprehend and meet the distinctive requirements of our customers. Through forging robust alliances with dependable suppliers and maintaining an exemplary quality assurance framework, we aspire to deliver exceptional outcomes that surpass our customers' expectations.">
+                        BIOXPHARMA accorde la plus grande importance à la satisfaction client. Nous nous efforçons de comprendre et de répondre aux exigences spécifiques de nos clients. En forgeant des alliances solides avec des fournisseurs fiables et en maintenant un cadre d'assurance qualité exemplaire, nous aspirons à offrir des résultats exceptionnels qui surpassent les attentes de nos clients.
+                    </p>
+                    <a href="#contact" class="btn-cc">
+                        <span data-fr="Contactez-Nous" data-en="Contact Us">Contactez-Nous</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== PORTFOLIO ======-->
+    <section id="portfolio" class="section portfolio-block">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag justify-content-center" data-fr="Notre Portfolio" data-en="Our Portfolio">Notre Portfolio</div>
+                <h2 class="section-title"
+                    data-fr="Catégories Thérapeutiques Stratégiques"
+                    data-en="Strategic Therapeutic Categories">
+                    Catégories Thérapeutiques Stratégiques
+                </h2>
+                <p class="section-desc mx-auto text-center"
+                   data-fr="Le portfolio de BIOXPHARMA se concentre sur des catégories thérapeutiques de haute valeur et sensibles pour le marché français."
+                   data-en="BIOXPHARMA's portfolio focuses on high-value and sensitive therapeutic categories for the French market.">
+                    Le portfolio de BIOXPHARMA se concentre sur des catégories thérapeutiques de haute valeur et sensibles pour le marché français.
+                </p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="port-card">
+                    <div class="pc-num">01</div>
+                    <div class="pc-icon"><img src="assets/img/1.png" alt=""></div>
+                    <h4 data-fr="Génériques de Haute Valeur" data-en="High-Value Generics">Génériques de Haute Valeur</h4>
+                    <p data-fr="Produits génériques premium assurant accessibilité et qualité pour le système de santé français."
+                       data-en="Premium generic products ensuring accessibility and quality for the French healthcare system.">
+                        Produits génériques premium assurant accessibilité et qualité pour le système de santé français.
+                    </p>
+                </div>
+                <div class="port-card">
+                    <div class="pc-num">02</div>
+                    <div class="pc-icon"><img src="assets/img/2.png" alt=""></div>
+                    <h4 data-fr="Biosimilaires" data-en="Biosimilars">Biosimilaires</h4>
+                    <p data-fr="Médicaments biosimilaires de pointe, offrant des alternatives thérapeutiques fiables et conformes."
+                       data-en="Cutting-edge biosimilar medicines, offering reliable therapeutic alternatives compliant with French standards.">
+                        Médicaments biosimilaires de pointe, offrant des alternatives thérapeutiques fiables et conformes.
+                    </p>
+                </div>
+                <div class="port-card">
+                    <div class="pc-num">03</div>
+                    <div class="pc-icon"><img src="assets/img/3.png" alt=""></div>
+                    <h4 data-fr="Insuline & Diabète" data-en="Insulin & Diabetes">Insuline & Diabète</h4>
+                    <p data-fr="Produits d'insuline et de soins du diabète, garantissant un approvisionnement fiable en France."
+                       data-en="Insulin and diabetes care products, ensuring a reliable supply for patients across France.">
+                        Produits d'insuline et de soins du diabète, garantissant un approvisionnement fiable en France.
+                    </p>
+                </div>
+                <div class="port-card">
+                    <div class="pc-num">04</div>
+                    <div class="pc-icon"><img src="assets/img/4.png" alt=""></div>
+                    <h4 data-fr="Vaccins" data-en="Vaccines">Vaccins</h4>
+                    <p data-fr="Vaccins et produits de vaccination, distribués en conformité avec les exigences réglementaires françaises."
+                       data-en="Vaccines and vaccination products, distributed in compliance with French regulatory requirements.">
+                        Vaccins et produits de vaccination, distribués en conformité avec les exigences réglementaires françaises.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== PILLARS ======-->
+    <section id="pillars" class="section pillars-block">
+        <div class="container">
+            <div class="text-center" style="position:relative;">
+                <div class="section-tag justify-content-center">
+                    <span data-fr="Nos Piliers Fondamentaux" data-en="Our Foundational Pillars">Nos Piliers Fondamentaux</span>
+                </div>
+                <h2 class="section-title"
+                    data-fr="Les Valeurs qui Définissent BIOXPHARMA"
+                    data-en="The Values that Define BIOXPHARMA">
+                    Les Valeurs qui Définissent BIOXPHARMA
+                </h2>
+            </div>
+            <div class="pillars-grid">
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-handshake"></i></div>
+                    <h5 data-fr="Partenariats de Confiance" data-en="Trusted Partnerships">Partenariats de Confiance</h5>
+                    <p data-fr="Relations solides avec des fournisseurs vérifiés, bâties sur la transparence et la fiabilité."
+                       data-en="Strong relationships with verified suppliers, built on transparency and reliability.">
+                        Relations solides avec des fournisseurs vérifiés, bâties sur la transparence et la fiabilité.
+                    </p>
+                </div>
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-certificate"></i></div>
+                    <h5 data-fr="Conformité Réglementaire" data-en="Regulatory Compliance">Conformité Réglementaire</h5>
+                    <p data-fr="Licence ANSM et respect strict des normes réglementaires françaises pour chaque transaction."
+                       data-en="ANSM license and strict compliance with French regulatory standards for every transaction.">
+                        Licence ANSM et respect strict des normes réglementaires françaises pour chaque transaction.
+                    </p>
+                </div>
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-truck"></i></div>
+                    <h5 data-fr="Chaîne d'Approvisionnement" data-en="Supply Chain">Chaîne d'Approvisionnement</h5>
+                    <p data-fr="Logistique pharmaceutique efficace et traçable, conçue pour la fiabilité du marché français."
+                       data-en="Efficient and traceable pharmaceutical logistics, designed for the French national market.">
+                        Logistique pharmaceutique efficace et traçable, conçue pour la fiabilité du marché français.
+                    </p>
+                </div>
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h5 data-fr="Sécurité des Patients" data-en="Patient Safety">Sécurité des Patients</h5>
+                    <p data-fr="La sécurité des patients est au cœur de chaque décision, avec une traçabilité complète."
+                       data-en="Patient safety is at the heart of every decision, with complete product traceability.">
+                        La sécurité des patients est au cœur de chaque décision, avec une traçabilité complète.
+                    </p>
+                </div>
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-chart-line"></i></div>
+                    <h5 data-fr="Intelligence de Marché" data-en="Market Intelligence">Intelligence de Marché</h5>
+                    <p data-fr="Connaissance approfondie du paysage pharmaceutique français pour un approvisionnement stratégique."
+                       data-en="Deep knowledge of the French pharmaceutical landscape for strategic sourcing.">
+                        Connaissance approfondie du paysage pharmaceutique français pour un approvisionnement stratégique.
+                    </p>
+                </div>
+                <div class="pill-card">
+                    <div class="pill-icon"><i class="fas fa-gem"></i></div>
+                    <h5 data-fr="Discrétion & Excellence" data-en="Discretion & Excellence">Discrétion & Excellence</h5>
+                    <p data-fr="Chaque transaction incarne le courtage stratégique — confiance, expertise et précision."
+                       data-en="Every transaction embodies strategic brokerage — trust, expertise and precision.">
+                        Chaque transaction incarne le courtage stratégique — confiance, expertise et précision.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== CTA BAND ======-->
+    <section class="cta-band">
+        <div class="container">
+            <h2 data-fr="Amélioration Continue" data-en="Continuous Improvement">Amélioration Continue</h2>
+            <p data-fr="Notre engagement envers l'amélioration continue imprègne chaque aspect de nos opérations — de la sélection de partenaires à l'assurance qualité et la gestion de la chaîne d'approvisionnement."
+               data-en="Our commitment to continuous improvement permeates every aspect of our operations — from partner selection to quality assurance and supply chain management.">
+                Notre engagement envers l'amélioration continue imprègne chaque aspect de nos opérations — de la sélection de partenaires à l'assurance qualité et la gestion de la chaîne d'approvisionnement.
+            </p>
+            <a href="#contact" class="btn-cta-outline">
+                <span data-fr="Discutons Ensemble" data-en="Let's Talk">Discutons Ensemble</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!--====== CONTACT ======-->
+    <section id="contact" class="section contact-block">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-tag justify-content-center" data-fr="Contact" data-en="Contact">Contact</div>
+                <h2 class="section-title" data-fr="Nous Contacter" data-en="Contact Us">Nous Contacter</h2>
+                <p class="section-desc mx-auto text-center"
+                   data-fr="Vous souhaitez en savoir plus sur nos services de courtage pharmaceutique ? N'hésitez pas à nous contacter."
+                   data-en="Would you like to learn more about our pharmaceutical brokerage services? Don't hesitate to get in touch.">
+                    Vous souhaitez en savoir plus sur nos services de courtage pharmaceutique ? N'hésitez pas à nous contacter.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-card">
+                    <form id="contact-form" onsubmit="return handleSubmit(event)">
+                        <div class="form-row-2">
+                            <div class="form-field">
+                                <label data-fr="Nom complet" data-en="Full Name">Nom complet</label>
+                                <input type="text" name="name" required
+                                       data-placeholder-fr="Entrez votre nom"
+                                       data-placeholder-en="Enter your name"
+                                       placeholder="Entrez votre nom">
+                            </div>
+                            <div class="form-field">
+                                <label data-fr="Email" data-en="Email">Email</label>
+                                <input type="email" name="email" required
+                                       data-placeholder-fr="Entrez votre email"
+                                       data-placeholder-en="Enter your email"
+                                       placeholder="Entrez votre email">
+                            </div>
+                        </div>
+                        <div class="form-row-2">
+                            <div class="form-field">
+                                <label data-fr="Entreprise" data-en="Company">Entreprise</label>
+                                <input type="text" name="company"
+                                       data-placeholder-fr="Nom de votre entreprise"
+                                       data-placeholder-en="Your company name"
+                                       placeholder="Nom de votre entreprise">
+                            </div>
+                            <div class="form-field">
+                                <label data-fr="Sujet" data-en="Subject">Sujet</label>
+                                <select name="subject">
+                                    <option value="" data-fr="Sélectionnez un sujet" data-en="Select a subject">Sélectionnez un sujet</option>
+                                    <option value="generics" data-fr="Génériques de Haute Valeur" data-en="High-Value Generics">Génériques de Haute Valeur</option>
+                                    <option value="biosimilars" data-fr="Biosimilaires" data-en="Biosimilars">Biosimilaires</option>
+                                    <option value="insulin" data-fr="Insuline & Diabète" data-en="Insulin & Diabetes">Insuline & Diabète</option>
+                                    <option value="vaccines" data-fr="Vaccins" data-en="Vaccines">Vaccins</option>
+                                    <option value="other" data-fr="Autre demande" data-en="Other inquiry">Autre demande</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label data-fr="Message" data-en="Message">Message</label>
+                            <textarea name="message" rows="4" required
+                                      data-placeholder-fr="Décrivez votre demande..."
+                                      data-placeholder-en="Describe your inquiry..."
+                                      placeholder="Décrivez votre demande..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit"
+                                data-fr="Envoyer le Message" data-en="Send Message">Envoyer le Message</button>
+                    </form>
+                </div>
+                <div class="contact-info-panel">
+                    <div>
+                        <h3 data-fr="Parlons de votre projet" data-en="Let's discuss your project">Parlons de votre projet</h3>
+                        <p class="text-muted" data-fr="BIOXPHARMA représente plus que la distribution — nous incarnons le courtage pharmaceutique stratégique, où la confiance, l'expertise et la précision définissent chaque transaction."
+                           data-en="BIOXPHARMA represents more than distribution — we embody strategic pharmaceutical brokerage, where trust, expertise and precision define every transaction.">
+                            BIOXPHARMA représente plus que la distribution — nous incarnons le courtage pharmaceutique stratégique, où la confiance, l'expertise et la précision définissent chaque transaction.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="ci-item">
+                            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <div class="ci-label" data-fr="Adresse" data-en="Address">Adresse</div>
+                                <div class="ci-val">36 rue Scheffer, 75016 Paris</div>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <div class="ci-label">Email</div>
+                                <div class="ci-val"><a href="mailto:info@bioxpharma.fr">info@bioxpharma.fr</a></div>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-icon"><i class="fas fa-globe"></i></div>
+                            <div>
+                                <div class="ci-label" data-fr="Site Web" data-en="Website">Site Web</div>
+                                <div class="ci-val"><a href="https://bioxpharma.fr">bioxpharma.fr</a></div>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <div class="ci-label" data-fr="Réglementation" data-en="Regulation">Réglementation</div>
+                                <div class="ci-val" data-fr="Agréé ANSM – France" data-en="ANSM Approved – France">Agréé ANSM – France</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--====== FOOTER ======-->
+    <footer class="bx-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/img/logo-footer.png" alt="BIOXPHARMA" class="footer-logo">
+                    <p data-fr="Courtage pharmaceutique stratégique pour le marché français. Confiance, expertise et précision définissent chaque transaction."
+                       data-en="Strategic pharmaceutical brokerage for the French market. Trust, expertise and precision define every transaction.">
+                        Courtage pharmaceutique stratégique pour le marché français. Confiance, expertise et précision définissent chaque transaction.
+                    </p>
+                    <img src="assets/img/poweredby.png" alt="Powered by BioNix" class="powered-by">
+                </div>
+                <div class="footer-col">
+                    <h6 data-fr="Portfolio Thérapeutique" data-en="Therapeutic Portfolio">Portfolio Thérapeutique</h6>
+                    <ul>
+                        <li data-fr="Génériques de Haute Valeur" data-en="High-Value Generics">Génériques de Haute Valeur</li>
+                        <li data-fr="Biosimilaires" data-en="Biosimilars">Biosimilaires</li>
+                        <li data-fr="Insuline & Soins du Diabète" data-en="Insulin & Diabetes Care">Insuline & Soins du Diabète</li>
+                        <li data-fr="Vaccins & Vaccination" data-en="Vaccines & Vaccination">Vaccins & Vaccination</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h6 data-fr="Notre Engagement" data-en="Our Commitment">Notre Engagement</h6>
+                    <p data-fr="BIOXPHARMA est dédiée à ses opérations établies en France, concentrant son expertise sur les exigences uniques et les normes réglementaires du marché national français."
+                       data-en="BIOXPHARMA is dedicated to its established operations within France, focusing its expertise on the unique demands and regulatory standards of the French national market.">
+                        BIOXPHARMA est dédiée à ses opérations établies en France, concentrant son expertise sur les exigences uniques et les normes réglementaires du marché national français.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <a href="https://bioxpharma.fr">BIOXPHARMA</a>.
+                    <span data-fr="Tous droits réservés" data-en="All Rights Reserved">Tous droits réservés</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!--====== BACK TO TOP ======-->
+    <button class="back-top" id="backTop"><i class="fas fa-chevron-up"></i></button>
+
+    <!--====== SCRIPTS ======-->
+    <script>
+        // ===== Navbar: static by default, fixed on scroll =====
+        var nav = document.getElementById('navbar');
+        var navSpacer = document.getElementById('navSpacer');
+        var navHeight = nav.offsetHeight;
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > navHeight) {
+                if (!nav.classList.contains('scrolled')) {
+                    nav.classList.add('scrolled');
+                    navSpacer.classList.add('active');
+                    navSpacer.style.height = navHeight + 'px';
+                }
+            } else {
+                nav.classList.remove('scrolled');
+                navSpacer.classList.remove('active');
+            }
+            document.getElementById('backTop').classList.toggle('visible', window.scrollY > 400);
+        });
+
+        // ===== Mobile menu =====
+        var mobileToggle = document.getElementById('mobileToggle');
+        var mobileOverlay = document.getElementById('mobileOverlay');
+        var mobilePanel = document.getElementById('mobilePanel');
+        var mobileClose = document.getElementById('mobileClose');
+
+        function openMobile() {
+            mobileOverlay.classList.add('open');
+            mobilePanel.classList.add('open');
+        }
+        function closeMobile() {
+            mobileOverlay.classList.remove('open');
+            mobilePanel.classList.remove('open');
+        }
+        mobileToggle.addEventListener('click', openMobile);
+        mobileOverlay.addEventListener('click', closeMobile);
+        mobileClose.addEventListener('click', closeMobile);
+        document.querySelectorAll('.mm-links a').forEach(function(a) {
+            a.addEventListener('click', closeMobile);
+        });
+
+        // ===== Back to top =====
+        document.getElementById('backTop').addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== Smooth scroll =====
+        document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+            a.addEventListener('click', function(e) {
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: target.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ===== Bilingual toggle =====
+        var currentLang = 'fr';
+
+        function switchLang(lang) {
+            currentLang = lang;
+
+            document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            var mmFr = document.querySelector('.mm-fr');
+            var mmEn = document.querySelector('.mm-en');
+            if (mmFr) mmFr.classList.toggle('active', lang === 'fr');
+            if (mmEn) mmEn.classList.toggle('active', lang === 'en');
+
+            document.documentElement.lang = lang;
+
+            document.querySelectorAll('[data-' + lang + ']').forEach(function(el) {
+                var text = el.getAttribute('data-' + lang);
+                if (!text) return;
+                if (el.getAttribute('data-html') === 'true') {
+                    el.innerHTML = text;
+                } else {
+                    el.textContent = text;
+                }
+            });
+
+            document.querySelectorAll('[data-placeholder-' + lang + ']').forEach(function(el) {
+                el.placeholder = el.getAttribute('data-placeholder-' + lang);
+            });
+
+            if (lang === 'fr') {
+                document.title = 'BIOXPHARMA France – Courtage Pharmaceutique Stratégique';
+                document.querySelector('meta[name="description"]').content = 'BIOXPHARMA France – Courtier pharmaceutique agréé ANSM. Génériques de haute valeur, biosimilaires, insuline et vaccins pour le marché français.';
+            } else {
+                document.title = 'BIOXPHARMA France – Strategic Pharmaceutical Brokerage';
+                document.querySelector('meta[name="description"]').content = 'BIOXPHARMA France – ANSM licensed pharmaceutical broker. High-value generics, biosimilars, insulin and vaccines for the French market.';
+            }
+        }
+
+        // ===== Contact form =====
+        function handleSubmit(e) {
+            e.preventDefault();
+            var form = e.target;
+            var btn = form.querySelector('.btn-submit');
+            var original = btn.textContent;
+
+            btn.textContent = currentLang === 'fr' ? 'Envoi en cours...' : 'Sending...';
+            btn.disabled = true;
+            btn.style.opacity = '0.7';
+
+            setTimeout(function() {
+                btn.textContent = currentLang === 'fr' ? 'Message Envoyé !' : 'Message Sent!';
+                btn.style.background = '#38a169';
+                btn.style.opacity = '1';
+                form.reset();
+
+                setTimeout(function() {
+                    btn.textContent = original;
+                    btn.style.background = '';
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+
+            return false;
+        }
+
+        // ===== Scroll animations =====
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.port-card, .pill-card, .trust-item, .about-img-wrap, .contact-form-card, .contact-info-panel, .fp-card, .pi-content, .cc-card').forEach(function(el) {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // ===== Hero video slider (3 videos) =====
+        var heroVideo = document.getElementById('heroVideo');
+        if (heroVideo) {
+            var heroVideoSources = [
+                'assets/img/hero-video.mp4',
+                'assets/img/hero-video2.mp4',
+                'assets/img/hero-video3.mp4'
+            ];
+            var heroVideoIndex = 0;
+
+            function setHeroVideoSource(index) {
+                heroVideo.src = heroVideoSources[index];
+                heroVideo.load();
+                var playPromise = heroVideo.play();
+                if (playPromise && typeof playPromise.catch === 'function') {
+                    playPromise.catch(function() {
+                        // Autoplay might be blocked; user interaction will start video.
+                    });
+                }
+            }
+
+            heroVideo.addEventListener('ended', function() {
+                heroVideoIndex = (heroVideoIndex + 1) % heroVideoSources.length;
+                setHeroVideoSource(heroVideoIndex);
+            });
+
+            // Initialize with the first video
+            setHeroVideoSource(heroVideoIndex);
+        }
+    </script>
+
+</body>
+
+</html>
